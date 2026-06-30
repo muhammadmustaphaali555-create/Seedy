@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sidi Kitchen and General Enterprises | Premium Kitchen Utensils in Kano</title>
+<meta name="description" content="Sidi Kitchen and General Enterprises offers premium, elegant, and affordable kitchen utensils for weddings, special occasions, and everyday home use in Kano, Nigeria.">
+<meta name="keywords" content="kitchen utensils Kano, wedding utensils Nigeria, Sidi kitchen enterprises, kofar wambai market kitchenware">
+<link rel="icon" href="assets/logo.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  :root{
+    --navy:#0b2d52;
+    --blue:#13427c;
+    --blue-light:#1f5fa8;
+    --gold:#d4af37;
+    --red:#c8202f;
+    --white:#ffffff;
+    --off-white:#f6f8fb;
+    --text:#33414f;
+    --shadow:0 10px 30px rgba(11,45,82,0.12);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Poppins',sans-serif;
+    color:var(--text);
+    background:var(--off-white);
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.logo-text{font-family:'Playfair Display',serif;}
+  a{text-decoration:none;color:inherit;}
+  ul{list-style:none;}
+  img{max-width:100%;display:block;}
+  .container{
+    width:100%;
+    max-width:1200px;
+    margin:0 auto;
+    padding:0 24px;
+  }
+  section{padding:90px 0;position:relative;}
+  .section-tag{
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-size:13px;
+    font-weight:600;
+    color:var(--gold);
+    display:block;
+    text-align:center;
+    margin-bottom:10px;
+  }
+  .section-title{
+    text-align:center;
+    font-size:clamp(28px,4vw,42px);
+    color:var(--navy);
+    margin-bottom:18px;
+    font-weight:700;
+  }
+  .section-sub{
+    text-align:center;
+    max-width:600px;
+    margin:0 auto 50px;
+    color:#5d6b79;
+    font-size:16px;
+    line-height:1.7;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:14px 32px;
+    border-radius:50px;
+    font-weight:600;
+    font-size:15px;
+    cursor:pointer;
+    border:none;
+    transition:all .35s ease;
+  }
+  .btn-primary{
+    background:linear-gradient(135deg,var(--gold),#b8932c);
+    color:var(--navy);
+    box-shadow:0 8px 20px rgba(212,175,55,0.35);
+  }
+  .btn-primary:hover{
+    transform:translateY(-3px);
+    box-shadow:0 14px 28px rgba(212,175,55,0.45);
+  }
+  .btn-outline{
+    background:transparent;
+    border:2px solid var(--white);
+    color:var(--white);
+  }
+  .btn-outline:hover{
+    background:var(--white);
+    color:var(--navy);
+    transform:translateY(-3px);
+  }
+  .btn-call{
+    background:var(--red);
+    color:var(--white);
+    box-shadow:0 8px 20px rgba(200,32,47,0.35);
+  }
+  .btn-call:hover{
+    transform:translateY(-3px);
+    box-shadow:0 14px 28px rgba(200,32,47,0.45);
+  }
+
+  /* NAVBAR */
+  header{
+    position:fixed;
+    top:0;left:0;right:0;
+    z-index:1000;
+    background:rgba(11,45,82,0.0);
+    transition:all .4s ease;
+    padding:16px 0;
+  }
+  header.scrolled{
+    background:rgba(11,45,82,0.96);
+    backdrop-filter:blur(8px);
+    box-shadow:0 6px 24px rgba(0,0,0,0.18);
+    padding:10px 0;
+  }
+  nav{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+  }
+  .nav-brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .nav-brand img{
+    height:48px;
+    width:48px;
+    object-fit:contain;
+    border-radius:8px;
+    background:#fff;
+    padding:4px;
+    transition:transform .3s ease;
+  }
+  .nav-brand:hover img{transform:scale(1.08) rotate(-3deg);}
+  .nav-brand-text{
+    color:var(--white);
+    font-size:15px;
+    line-height:1.2;
+    font-weight:600;
+  }
+  .nav-brand-text span{
+    display:block;
+    font-size:11px;
+    font-weight:400;
+    color:var(--gold);
+    letter-spacing:1px;
+  }
+  .nav-links{
+    display:flex;
+    gap:34px;
+    align-items:center;
+  }
+  .nav-links a{
+    color:var(--white);
+    font-size:15px;
+    font-weight:500;
+    position:relative;
+    padding:6px 0;
+  }
+  .nav-links a::after{
+    content:'';
+    position:absolute;
+    left:0;bottom:0;
+    width:0;height:2px;
+    background:var(--gold);
+    transition:width .3s ease;
+  }
+  .nav-links a:hover::after{width:100%;}
+  .nav-call{
+    padding:10px 22px;
+    font-size:14px;
+  }
+  .hamburger{
+    display:none;
+    flex-direction:column;
+    gap:5px;
+    cursor:pointer;
+    z-index:1100;
+  }
+  .hamburger span{
+    width:26px;height:2px;
+    background:var(--white);
+    transition:all .3s ease;
+  }
+
+  /* HERO */
+  .hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    position:relative;
+    background:linear-gradient(160deg,var(--navy) 0%,var(--blue) 55%,var(--blue-light) 100%);
+    padding:160px 20px 100px;
+    overflow:hidden;
+  }
+  .hero::before,.hero::after{
+    content:'';
+    position:absolute;
+    border-radius:50%;
+    background:radial-gradient(circle,rgba(212,175,55,0.18),transparent 70%);
+  }
+  .hero::before{width:500px;height:500px;top:-150px;left:-150px;}
+  .hero::after{width:600px;height:600px;bottom:-200px;right:-150px;}
+  .hero-content{position:relative;z-index:2;max-width:760px;}
+  .hero-logo{
+    width:150px;height:150px;
+    border-radius:50%;
+    background:#fff;
+    padding:14px;
+    margin:0 auto 30px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.35), 0 0 0 6px rgba(212,175,55,0.25);
+    animation:floatLogo 4.5s ease-in-out infinite;
+    object-fit:contain;
+  }
+  @keyframes floatLogo{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-14px);}
+  }
+  .hero h1{
+    color:var(--white);
+    font-size:clamp(30px,5.5vw,54px);
+    line-height:1.25;
+    font-weight:800;
+    margin-bottom:20px;
+    animation:fadeUp 1s ease;
+  }
+  .hero h1 .accent{color:var(--gold);}
+  .hero p{
+    color:#dce6f2;
+    font-size:clamp(15px,2vw,18px);
+    line-height:1.8;
+    margin-bottom:38px;
+    animation:fadeUp 1.2s ease;
+  }
+  .hero-btns{
+    display:flex;
+    gap:18px;
+    justify-content:center;
+    flex-wrap:wrap;
+    animation:fadeUp 1.4s ease;
+  }
+  @keyframes fadeUp{
+    from{opacity:0;transform:translateY(30px);}
+    to{opacity:1;transform:translateY(0);}
+  }
+  .scroll-indicator{
+    position:absolute;
+    bottom:30px;left:50%;
+    transform:translateX(-50%);
+    color:var(--gold);
+    font-size:22px;
+    animation:bounce 2s infinite;
+  }
+  @keyframes bounce{
+    0%,100%{transform:translate(-50%,0);}
+    50%{transform:translate(-50%,10px);}
+  }
+
+  /* ABOUT */
+  .about{background:var(--white);}
+  .about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+  }
+  .about-img{
+    background:linear-gradient(135deg,var(--navy),var(--blue-light));
+    border-radius:20px;
+    padding:50px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:var(--shadow);
+  }
+  .about-img img{
+    width:200px;
+    background:#fff;
+    border-radius:16px;
+    padding:18px;
+  }
+  .about-text h2{
+    font-size:clamp(26px,4vw,36px);
+    color:var(--navy);
+    margin-bottom:20px;
+  }
+  .about-text p{
+    color:#5d6b79;
+    line-height:1.9;
+    margin-bottom:16px;
+    font-size:15.5px;
+  }
+  .about-points{
+    margin-top:24px;
+    display:grid;
+    gap:14px;
+  }
+  .about-points li{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-weight:500;
+    color:var(--navy);
+  }
+  .about-points i{
+    color:var(--gold);
+    background:rgba(212,175,55,0.12);
+    width:34px;height:34px;
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+  }
+
+  /* COLLECTION */
+  .collection{background:var(--off-white);}
+  .cards-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:32px;
+  }
+  .card{
+    background:var(--white);
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    transition:transform .4s ease, box-shadow .4s ease;
+  }
+  .card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 45px rgba(11,45,82,0.18);
+  }
+  .card-img{
+    height:200px;
+    background:linear-gradient(135deg,var(--blue),var(--blue-light));
+    display:flex;align-items:center;justify-content:center;
+    position:relative;
+    overflow:hidden;
+  }
+  .card-img i{
+    font-size:54px;
+    color:rgba(255,255,255,0.9);
+  }
+  .card-img::after{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:linear-gradient(135deg,rgba(212,175,55,0.15),transparent);
+  }
+  .card-body{padding:26px;}
+  .card-body h3{
+    color:var(--navy);
+    font-size:20px;
+    margin-bottom:10px;
+  }
+  .card-body p{
+    color:#5d6b79;
+    font-size:14.5px;
+    line-height:1.7;
+  }
+
+  /* WHY CHOOSE US */
+  .why{background:linear-gradient(160deg,var(--navy),var(--blue));}
+  .why .section-title,.why .section-sub{color:var(--white);}
+  .why .section-sub{color:#cfe0f0;}
+  .why-grid{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:24px;
+  }
+  .why-card{
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.12);
+    border-radius:16px;
+    padding:30px 20px;
+    text-align:center;
+    transition:all .35s ease;
+  }
+  .why-card:hover{
+    background:rgba(212,175,55,0.15);
+    transform:translateY(-8px);
+    border-color:var(--gold);
+  }
+  .why-card i{
+    font-size:32px;
+    color:var(--gold);
+    margin-bottom:16px;
+  }
+  .why-card h3{
+    color:var(--white);
+    font-size:15px;
+    font-weight:600;
+  }
+
+  /* TESTIMONIALS */
+  .testimonials{background:var(--white);}
+  .test-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+  }
+  .test-card{
+    background:var(--off-white);
+    border-radius:18px;
+    padding:34px 28px;
+    position:relative;
+    box-shadow:var(--shadow);
+    transition:transform .35s ease;
+  }
+  .test-card:hover{transform:translateY(-6px);}
+  .test-card i.quote{
+    color:var(--gold);
+    font-size:26px;
+    margin-bottom:14px;
+  }
+  .test-card p{
+    color:#5d6b79;
+    font-style:italic;
+    line-height:1.8;
+    margin-bottom:20px;
+    font-size:14.5px;
+  }
+  .test-author{
+    display:flex;
+    align-items:center;
+    gap:12px;
+  }
+  .test-avatar{
+    width:46px;height:46px;
+    border-radius:50%;
+    background:linear-gradient(135deg,var(--navy),var(--blue-light));
+    display:flex;align-items:center;justify-content:center;
+    color:var(--white);font-weight:700;
+  }
+  .test-author h4{color:var(--navy);font-size:15px;}
+  .test-author span{color:var(--gold);font-size:12px;}
+  .stars{color:var(--gold);font-size:13px;margin-top:4px;}
+
+  /* BLOG */
+  .blog{background:var(--off-white);}
+  .blog-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+  }
+  .blog-card{
+    background:var(--white);
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    transition:transform .35s ease;
+  }
+  .blog-card:hover{transform:translateY(-8px);}
+  .blog-img{
+    height:170px;
+    background:linear-gradient(135deg,var(--blue-light),var(--navy));
+    display:flex;align-items:center;justify-content:center;
+  }
+  .blog-img i{font-size:42px;color:rgba(255,255,255,0.9);}
+  .blog-body{padding:24px;}
+  .blog-date{
+    color:var(--gold);
+    font-size:12px;
+    font-weight:600;
+    letter-spacing:1px;
+    text-transform:uppercase;
+  }
+  .blog-body h3{
+    color:var(--navy);
+    font-size:18px;
+    margin:10px 0;
+  }
+  .blog-body p{
+    color:#5d6b79;
+    font-size:14px;
+    line-height:1.7;
+    margin-bottom:14px;
+  }
+  .blog-link{
+    color:var(--blue);
+    font-weight:600;
+    font-size:14px;
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+  }
+  .blog-link i{transition:transform .3s ease;font-size:12px;}
+  .blog-link:hover i{transform:translateX(5px);}
+
+  /* CONTACT */
+  .contact{background:linear-gradient(160deg,var(--navy),var(--blue));}
+  .contact .section-title,.contact .section-sub{color:var(--white);}
+  .contact .section-sub{color:#cfe0f0;}
+  .contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1.2fr;
+    gap:50px;
+  }
+  .contact-info{
+    display:flex;
+    flex-direction:column;
+    gap:24px;
+  }
+  .info-item{
+    display:flex;
+    gap:16px;
+    align-items:flex-start;
+    background:rgba(255,255,255,0.06);
+    padding:20px;
+    border-radius:14px;
+    border:1px solid rgba(255,255,255,0.1);
+    transition:all .3s ease;
+  }
+  .info-item:hover{background:rgba(212,175,55,0.15);}
+  .info-item i{
+    font-size:20px;
+    color:var(--gold);
+    background:rgba(212,175,55,0.15);
+    width:44px;height:44px;
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    flex-shrink:0;
+  }
+  .info-item h4{color:var(--white);font-size:15px;margin-bottom:4px;}
+  .info-item p{color:#cfe0f0;font-size:14px;line-height:1.6;}
+  .contact-form{
+    background:var(--white);
+    border-radius:18px;
+    padding:38px;
+    box-shadow:var(--shadow);
+  }
+  .form-group{margin-bottom:20px;}
+  .form-group label{
+    display:block;
+    font-size:13px;
+    font-weight:600;
+    color:var(--navy);
+    margin-bottom:8px;
+  }
+  .form-group input,.form-group textarea{
+    width:100%;
+    padding:13px 16px;
+    border:1.5px solid #e1e8f0;
+    border-radius:10px;
+    font-family:'Poppins',sans-serif;
+    font-size:14px;
+    transition:border .3s ease;
+    background:var(--off-white);
+  }
+  .form-group input:focus,.form-group textarea:focus{
+    outline:none;
+    border-color:var(--gold);
+  }
+  .form-group textarea{resize:vertical;min-height:110px;}
+  .form-submit{
+    width:100%;
+    justify-content:center;
+    background:linear-gradient(135deg,var(--navy),var(--blue-light));
+    color:var(--white);
+  }
+  .form-submit:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(11,45,82,0.3);}
+  .form-note{
+    text-align:center;
+    margin-top:14px;
+    font-size:13px;
+    color:#3a8a3a;
+    display:none;
+  }
+
+  /* FOOTER */
+  footer{
+    background:#081d38;
+    color:#cfe0f0;
+    padding:60px 0 0;
+  }
+  .footer-grid{
+    display:grid;
+    grid-template-columns:1.4fr 1fr 1fr;
+    gap:40px;
+    padding-bottom:40px;
+    border-bottom:1px solid rgba(255,255,255,0.1);
+  }
+  .footer-brand{display:flex;gap:12px;align-items:center;margin-bottom:16px;}
+  .footer-brand img{height:46px;width:46px;border-radius:8px;background:#fff;padding:4px;}
+  .footer-brand h3{color:var(--white);font-size:16px;}
+  footer p{font-size:14px;line-height:1.8;color:#9fb4c9;}
+  .footer-col h4{color:var(--white);font-size:15px;margin-bottom:18px;}
+  .footer-col ul li{margin-bottom:10px;}
+  .footer-col ul li a{
+    color:#9fb4c9;
+    font-size:14px;
+    transition:color .3s ease, padding-left .3s ease;
+  }
+  .footer-col ul li a:hover{color:var(--gold);padding-left:5px;}
+  .footer-social{display:flex;gap:12px;margin-top:16px;}
+  .footer-social a{
+    width:38px;height:38px;
+    border-radius:50%;
+    background:rgba(255,255,255,0.08);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--white);
+    transition:all .3s ease;
+  }
+  .footer-social a:hover{background:var(--gold);color:var(--navy);transform:translateY(-4px);}
+  .footer-bottom{
+    text-align:center;
+    padding:24px 0;
+    font-size:13px;
+    color:#7e93a8;
+  }
+
+  /* FLOATING BUTTONS */
+  .float-btns{
+    position:fixed;
+    bottom:26px;right:26px;
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+    z-index:999;
+  }
+  .float-btn{
+    width:58px;height:58px;
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    color:#fff;
+    font-size:24px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+    transition:transform .3s ease;
+    animation:pulse 2.4s infinite;
+  }
+  .float-btn:hover{transform:scale(1.1);}
+  .whatsapp-btn{background:#25D366;}
+  .call-btn{background:var(--red);animation-delay:.3s;}
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(255,255,255,0.35),0 10px 25px rgba(0,0,0,0.25);}
+    70%{box-shadow:0 0 0 14px rgba(255,255,255,0),0 10px 25px rgba(0,0,0,0.25);}
+    100%{box-shadow:0 0 0 0 rgba(255,255,255,0),0 10px 25px rgba(0,0,0,0.25);}
+  }
+
+  /* REVEAL ANIMATION */
+  .reveal{opacity:0;transform:translateY(40px);transition:all .8s ease;}
+  .reveal.active{opacity:1;transform:translateY(0);}
+
+  /* RESPONSIVE */
+  @media(max-width:992px){
+    .about-grid,.contact-grid{grid-template-columns:1fr;}
+    .cards-grid,.test-grid,.blog-grid{grid-template-columns:repeat(2,1fr);}
+    .why-grid{grid-template-columns:repeat(3,1fr);}
+  }
+  @media(max-width:768px){
+    .nav-links{
+      position:fixed;
+      top:0;right:-100%;
+      width:75%;
+      max-width:320px;
+      height:100vh;
+      background:var(--navy);
+      flex-direction:column;
+      justify-content:center;
+      gap:30px;
+      transition:right .4s ease;
+      box-shadow:-10px 0 30px rgba(0,0,0,0.3);
+    }
+    .nav-links.open{right:0;}
+    .hamburger{display:flex;}
+    .nav-call{display:none;}
+    section{padding:64px 0;}
+    .cards-grid,.test-grid,.blog-grid,.why-grid{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+  }
+  @media(max-width:480px){
+    .hero{padding-top:130px;}
+    .hero-logo{width:110px;height:110px;}
+    .hero-btns{flex-direction:column;width:100%;}
+    .hero-btns .btn{width:100%;justify-content:center;}
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="container">
+    <nav>
+      <a href="#home" class="nav-brand">
+        <img src="assets/logo.jpg" alt="Sidi Kitchen and General Enterprises Logo">
+        <div class="nav-brand-text">
+          Sidi Kitchen
+          <span>& General Enterprises</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#disclaimer" class="nav-link">Disclaimer</a></li>
+        <li><a href="#privacy" class="nav-link">Privacy Policy</a></li>
+        <li><a href="#contact" class="nav-link">Contact Us</a></li>
+        <li><a href="tel:+2348102556302" class="btn btn-primary nav-call"><i class="fa-solid fa-phone"></i> Call Now</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <img src="assets/logo.jpg" alt="Sidi Kitchen and General Enterprises" class="hero-logo">
+    <h1>Premium <span class="accent">Kitchen Utensils</span> for Home Use</h1>
+    <p>Discover elegant, high-quality, and affordable kitchen utensils designs made for weddings, special occasions, and house fashion.</p>
+    <div class="hero-btns">
+      <a href="#collection" class="btn btn-primary"><i class="fa-solid fa-bag-shopping"></i> Shop Now</a>
+      <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-envelope"></i> Contact Us</a>
+    </div>
+  </div>
+  <a href="#about" class="scroll-indicator"><i class="fa-solid fa-chevron-down"></i></a>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img reveal">
+        <img src="assets/logo.jpg" alt="Sidi Kitchen and General Enterprises">
+      </div>
+      <div class="about-text reveal">
+        <span class="section-tag">About Us</span>
+        <h2>Crafting Elegance Into Every Kitchen</h2>
+        <p>Sidi Kitchen and General Enterprises is a trusted name in premium kitchen utensils, proudly serving families and event planners across Kano State and beyond. We blend quality craftsmanship with elegant design to bring sophistication to every home.</p>
+        <p>From everyday essentials to bespoke wedding collections, our mission is to make every kitchen feel like a celebration of style, durability, and affordability.</p>
+        <ul class="about-points">
+          <li><i class="fa-solid fa-check"></i> Premium Quality Materials</li>
+          <li><i class="fa-solid fa-check"></i> Trusted by Hundreds of Customers</li>
+          <li><i class="fa-solid fa-check"></i> Custom Orders Available</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COLLECTION -->
+<section class="collection" id="collection">
+  <div class="container">
+    <span class="section-tag">Our Collection</span>
+    <h2 class="section-title">Featured Collection</h2>
+    <p class="section-sub">Explore our handpicked range of kitchen utensils designed for every occasion and lifestyle.</p>
+    <div class="cards-grid">
+      <div class="card reveal">
+        <div class="card-img"><i class="fa-solid fa-ring"></i></div>
+        <div class="card-body">
+          <h3>Wedding Utensils</h3>
+          <p>Elegant, beautifully designed kitchen sets made to add a touch of luxury to weddings and special ceremonies.</p>
+        </div>
+      </div>
+      <div class="card reveal">
+        <div class="card-img"><i class="fa-solid fa-kitchen-set"></i></div>
+        <div class="card-body">
+          <h3>Classic Kitchen Utensils</h3>
+          <p>Durable, everyday kitchen essentials combining timeless design with modern functionality for every home.</p>
+        </div>
+      </div>
+      <div class="card reveal">
+        <div class="card-img"><i class="fa-solid fa-gem"></i></div>
+        <div class="card-body">
+          <h3>Custom Orders</h3>
+          <p>Personalized utensil sets tailored to your exact taste, occasion, and budget — crafted just for you.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why">
+  <div class="container">
+    <span class="section-tag">Our Promise</span>
+    <h2 class="section-title">Why Choose Us</h2>
+    <p class="section-sub">We are committed to delivering excellence in every piece we offer.</p>
+    <div class="why-grid">
+      <div class="why-card reveal"><i class="fa-solid fa-award"></i><h3>Premium Quality Fabrics</h3></div>
+      <div class="why-card reveal"><i class="fa-solid fa-tags"></i><h3>Affordable Prices</h3></div>
+      <div class="why-card reveal"><i class="fa-solid fa-wand-magic-sparkles"></i><h3>Modern Designs</h3></div>
+      <div class="why-card reveal"><i class="fa-solid fa-bolt"></i><h3>Fast Customer Service</h3></div>
+      <div class="why-card reveal"><i class="fa-solid fa-handshake"></i><h3>Trusted by Customers</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="container">
+    <span class="section-tag">Testimonials</span>
+    <h2 class="section-title">What Our Customers Say</h2>
+    <p class="section-sub">Real feedback from real customers who trust Sidi Kitchen and General Enterprises.</p>
+    <div class="test-grid">
+      <div class="test-card reveal">
+        <i class="fa-solid fa-quote-left quote"></i>
+        <p>I purchased a full wedding utensil set and it exceeded my expectations. Elegant, durable, and reasonably priced!</p>
+        <div class="test-author">
+          <div class="test-avatar">A</div>
+          <div>
+            <h4>Aisha M.</h4>
+            <span>Kano State</span>
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+        </div>
+      </div>
+      <div class="test-card reveal">
+        <i class="fa-solid fa-quote-left quote"></i>
+        <p>Fast service and beautiful designs. Sidi Kitchen is now my go-to for all my kitchenware needs.</p>
+        <div class="test-author">
+          <div class="test-avatar">U</div>
+          <div>
+            <h4>Usman B.</h4>
+            <span>Kano State</span>
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+        </div>
+      </div>
+      <div class="test-card reveal">
+        <i class="fa-solid fa-quote-left quote"></i>
+        <p>The custom order process was smooth and the quality is top-notch. Highly recommend to anyone in Kano!</p>
+        <div class="test-author">
+          <div class="test-avatar">F</div>
+          <div>
+            <h4>Fatima K.</h4>
+            <span>Kano State</span>
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="blog" id="blog">
+  <div class="container">
+    <span class="section-tag">Our Blog</span>
+    <h2 class="section-title">Latest Posts & Tips</h2>
+    <p class="section-sub">Insights, tips, and stories from the world of premium kitchenware.</p>
+    <div class="blog-grid">
+      <div class="blog-card reveal">
+        <div class="blog-img"><i class="fa-solid fa-newspaper"></i></div>
+        <div class="blog-body">
+          <span class="blog-date">June 2026</span>
+          <h3>5 Must-Have Utensils for Your Wedding Kitchen</h3>
+          <p>Planning a wedding? Here are five essential kitchen utensils every new home needs for a smooth start.</p>
+          <a href="#contact" class="blog-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="blog-card reveal">
+        <div class="blog-img"><i class="fa-solid fa-lightbulb"></i></div>
+        <div class="blog-body">
+          <span class="blog-date">May 2026</span>
+          <h3>How to Choose Quality Kitchenware on a Budget</h3>
+          <p>Affordable doesn't mean low quality. Discover our tips for choosing durable, beautiful kitchen pieces.</p>
+          <a href="#contact" class="blog-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="blog-card reveal">
+        <div class="blog-img"><i class="fa-solid fa-utensils"></i></div>
+        <div class="blog-body">
+          <span class="blog-date">April 2026</span>
+          <h3>Trending Kitchen Designs This Season</h3>
+          <p>Explore the modern kitchen utensil trends taking over homes across Kano State this year.</p>
+          <a href="#contact" class="blog-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <span class="section-tag">Get In Touch</span>
+    <h2 class="section-title">Contact Us</h2>
+    <p class="section-sub">We'd love to hear from you. Reach out for orders, inquiries, or custom requests.</p>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="info-item">
+          <i class="fa-solid fa-phone"></i>
+          <div><h4>Phone</h4><p>+2348102556302</p></div>
+        </div>
+        <div class="info-item">
+          <i class="fa-solid fa-envelope"></i>
+          <div><h4>Email</h4><p>Muhammadmustaphaali555@gmail.com</p></div>
+        </div>
+        <div class="info-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <div><h4>Address</h4><p>Kofar Wambai Market, opposite Filin Idi, Line Wali Dan China Store, Kano State, Nigeria</p></div>
+        </div>
+      </div>
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" placeholder="Your full name" required>
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="Your phone number" required>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Tell us what you need..." required></textarea>
+        </div>
+        <button type="submit" class="btn form-submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+        <p class="form-note" id="formNote">✅ Thank you! Your message has been received.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- DISCLAIMER -->
+<section id="disclaimer" style="background:var(--white);padding:70px 0;">
+  <div class="container">
+    <span class="section-tag">Legal</span>
+    <h2 class="section-title">Disclaimer</h2>
+    <p class="section-sub" style="max-width:760px;">All product images on this website are for illustrative purposes only. Actual products may vary slightly in design, color, or finish. Sidi Kitchen and General Enterprises is not liable for any indirect or incidental damages arising from product use. Please contact us directly for accurate product details before purchase.</p>
+  </div>
+</section>
+
+<!-- PRIVACY POLICY -->
+<section id="privacy" style="background:var(--off-white);padding:70px 0;">
+  <div class="container">
+    <span class="section-tag">Legal</span>
+    <h2 class="section-title">Privacy Policy</h2>
+    <p class="section-sub" style="max-width:760px;">We respect your privacy. Any personal information shared with us through our contact form (name, phone number, message) is used solely to respond to your inquiries and is never sold or shared with third parties without your consent.</p>
+  </div>
+</section>
+
+<!-- CERTIFICATION -->
+<section id="certification" style="background:var(--white);padding:80px 0;">
+  <div class="container">
+    <span class="section-tag">Credentials</span>
+    <h2 class="section-title">Our Certification</h2>
+    <p class="section-sub">We take professionalism seriously — here is one of our verified credentials.</p>
+    <div class="reveal" style="max-width:560px;margin:0 auto;text-align:center;">
+      <img src="assets/certificate.jpg" alt="freeCodeCamp Responsive Web Design Certificate" style="border-radius:16px;box-shadow:var(--shadow);width:100%;">
+      <a href="https://freecodecamp.org/certification/fcc-2344319d-89fb-4b64-bbdb-ed3c051d52dc/responsive-web-design" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:24px;">
+        <i class="fa-solid fa-circle-check"></i> Verify Certificate
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="reveal">
+        <div class="footer-brand">
+          <img src="assets/logo.jpg" alt="Sidi Kitchen Logo">
+          <h3>Sidi Kitchen & General Enterprises</h3>
+        </div>
+        <p>Premium, elegant, and affordable kitchen utensils for every home, wedding, and special occasion.</p>
+        <div class="footer-social">
+          <a href="https://wa.me/2348102556302" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="tel:+2348102556302"><i class="fa-solid fa-phone"></i></a>
+          <a href="mailto:Muhammadmustaphaali555@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer-col reveal">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#disclaimer">Disclaimer</a></li>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="certificate.html">Our Certification</a></li>
+        </ul>
+      </div>
+      <div class="footer-col reveal">
+        <h4>Contact Info</h4>
+        <ul>
+          <li><a href="tel:+2348102556302">+234 810 255 6302</a></li>
+          <li><a href="mailto:Muhammadmustaphaali555@gmail.com">Muhammadmustaphaali555@gmail.com</a></li>
+          <li><a href="#contact">Kofar Wambai Market, Kano State</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Sidi Kitchen and General Enterprises. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="float-btns">
+  <a href="https://wa.me/2348102556302" target="_blank" rel="noopener" class="float-btn whatsapp-btn" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <a href="tel:+2348102556302" class="float-btn call-btn" aria-label="Call Now"><i class="fa-solid fa-phone"></i></a>
+</div>
+
+<script>
+  // Header scroll effect
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // Mobile menu toggle
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('navLinks');
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    hamburger.classList.toggle('active');
+  });
+  document.querySelectorAll('.nav-link').forEach(link => {
+    link.addEventListener('click', () => navLinks.classList.remove('open'));
+  });
+
+  // Scroll reveal animation
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('active');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => observer.observe(el));
+
+  // Contact form (front-end only demo)
+  const form = document.getElementById('contactForm');
+  const note = document.getElementById('formNote');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    note.style.display = 'block';
+    form.reset();
+    setTimeout(() => { note.style.display = 'none'; }, 5000);
+  });
+</script>
+</body>
+</html>
